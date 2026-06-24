@@ -1,0 +1,34 @@
+{
+	"info": {
+		"name": "Symfony Lesson CRUD",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Get All Lessons",
+			"request": { "method": "GET", "url": { "raw": "http://127.0.0.1:8001/lessons", "host": ["127", "0", "0", "1"], "port": "8001", "path": ["lessons"] } }
+		},
+		{
+			"name": "Create Lesson",
+			"request": {
+				"method": "POST",
+				"header": [ { "key": "Content-Type", "value": "application/json" } ],
+				"body": { "mode": "raw", "raw": "{\n  \"topic\": \"Похідна\",\n  \"date\": \"2026-06-26\"\n}" },
+				"url": { "raw": "http://127.0.0.1:8001/lessons", "host": ["127", "0", "0", "1"], "port": "8001", "path": ["lessons"] }
+			}
+		},
+		{
+			"name": "Update Lesson",
+			"request": {
+				"method": "PATCH",
+				"header": [ { "key": "Content-Type", "value": "application/json" } ],
+				"body": { "mode": "raw", "raw": "{\n  \"level\": \"NMT\"\n}" },
+				"url": { "raw": "http://127.0.0.1:8001/lessons/1", "host": ["127", "0", "0", "1"], "port": "8001", "path": ["lessons", "1"] }
+			}
+		},
+		{
+			"name": "Delete Lesson",
+			"request": { "method": "DELETE", "url": { "raw": "http://127.0.0.1:8001/lessons/1", "host": ["127", "0", "0", "1"], "port": "8001", "path": ["lessons", "1"] } }
+		}
+	]
+}

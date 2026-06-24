@@ -1,0 +1,34 @@
+{
+	"info": {
+		"name": "Laravel Lesson CRUD",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Get All Lessons",
+			"request": { "method": "GET", "url": { "raw": "http://127.0.0.1:8000/lessons", "host": ["127", "0", "0", "1"], "port": "8000", "path": ["lessons"] } }
+		},
+		{
+			"name": "Create Lesson",
+			"request": {
+				"method": "POST",
+				"header": [ { "key": "Content-Type", "value": "application/json" } ],
+				"body": { "mode": "raw", "raw": "{\n  \"topic\": \"Системи рівнянь\",\n  \"date\": \"2026-06-25\"\n}" },
+				"url": { "raw": "http://127.0.0.1:8000/lessons", "host": ["127", "0", "0", "1"], "port": "8000", "path": ["lessons"] }
+			}
+		},
+		{
+			"name": "Update Lesson",
+			"request": {
+				"method": "PATCH",
+				"header": [ { "key": "Content-Type", "value": "application/json" } ],
+				"body": { "mode": "raw", "raw": "{\n  \"level\": \"Base\"\n}" },
+				"url": { "raw": "http://127.0.0.1:8000/lessons/1", "host": ["127", "0", "0", "1"], "port": "8000", "path": ["lessons", "1"] }
+			}
+		},
+		{
+			"name": "Delete Lesson",
+			"request": { "method": "DELETE", "url": { "raw": "http://127.0.0.1:8000/lessons/1", "host": ["127", "0", "0", "1"], "port": "8000", "path": ["lessons", "1"] } }
+		}
+	]
+}
